@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PKS Group Hisaab</title>
+<meta name="claude:search" content="A mobile-first accounting web app for a small group of businesses. People log in with a PIN, see a dashboard of today's and this month's income, expense and cash balances, add entries, and admins approve pending entries and set user permissions. It looks like a simple dark-blue banking app with cards and a bottom tab bar.">
+<meta name="theme-color" content="#0a2540">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="top">
+  <div class="brand"><b id="firmName">PKS Group</b><span id="who"></span></div>
+  <button id="logoutBtn" class="ghost" hidden>Logout</button>
+</header>
+<main id="app"><p class="muted pad">Loading…</p></main>
+<nav id="tabs" hidden>
+  <a href="#dashboard" data-v="dashboard">Dashboard</a>
+  <a href="#entries" data-v="entries">Entries</a>
+  <a href="#new" data-v="new" class="plus">+ Entry</a>
+  <a href="#admin" data-v="admin" id="adminTab">Admin</a>
+</nav>
+<div id="sheet" hidden></div>
+<div id="toast" hidden></div>
+<script src="config.js"></script>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
